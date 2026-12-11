@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logiciel d'urbanisme pour Revit et AutoCAD avec agents IA | Atelier Parcelle</title>
+<meta name="description" content="Atelier Parcelle Pro : analyse de parcelle, PLU, servitudes, qualification DP/PC et fond de plan DXF pour Revit et AutoCAD, avec des agents IA (Claude) qui rédigent et contrôlent vos dossiers.">
+<!-- VERSION DE DÉMONSTRATION : retirer la ligne robots ci-dessous et le bandeau .demo quand les mentions légales sont complètes. -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://www.atelier-parcelle.fr/professionnels.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Logiciel d'urbanisme pour Revit et AutoCAD avec agents IA | Atelier Parcelle">
+<meta property="og:description" content="Atelier Parcelle Pro : analyse de parcelle, PLU, servitudes, qualification DP/PC et fond de plan DXF pour Revit et AutoCAD, avec des agents IA (Claude) qui rédigent et contrôlent vos dossiers.">
+<meta property="og:locale" content="fr_FR">
+</head>
+<body>
+<div class="demo">Version de démonstration : site en préparation, aucune commande n'est encore possible.</div>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html">Atelier <span>Parcelle</span></a>
+    <nav>
+      <a class="hide-sm" href="particuliers.html">Particuliers</a>
+      <a class="hide-sm" href="professionnels.html" aria-current="page">Professionnels</a>
+      <a class="hide-sm" href="sur-mesure.html">Sur mesure</a>
+      <a class="btn" href="professionnels.html#contact">Nous écrire</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="wrap hero">
+    <span class="kicker">Atelier Parcelle Pro · programme pilote</span>
+    <h1>Préparez un permis en minutes, pas en demi-journées.</h1>
+    <p>Pour les bureaux d'études, dessinateurs, constructeurs et artisans qui montent des DP et des PC sous Revit ou AutoCAD. Une adresse suffit : le logiciel récupère la parcelle, le PLU, les servitudes, dit quel dossier il faut, et produit le fond de plan prêt à importer.</p>
+    <div class="cta">
+      <a class="btn" href="#contact">Rejoindre le pilote</a>
+      <a class="btn ghost" href="#fonctions">Voir les fonctions</a>
+    </div>
+    <div class="proof">
+      <span><b>Revit</b> 2027 (via MCP Autodesk) et import DXF</span>
+      <span><b>AutoCAD</b> DXF + commandes AutoLISP</span>
+      <span><b>Agents IA</b> Claude pour rédiger et contrôler</span>
+    </div>
+  </div>
+
+  <section id="fonctions">
+    <div class="wrap two">
+      <div>
+        <h2>Une adresse → un dossier de départ complet</h2>
+        <p class="lead">En une commande, le logiciel crée le dossier client avec :</p>
+        <ul>
+          <li><b>Fiche parcelle</b> : référence cadastrale, contenance, document d'urbanisme, zone, lien direct vers la page du règlement.</li>
+          <li><b>Servitudes</b> : site patrimonial remarquable, abords de monuments historiques (ABF), plans de prévention des risques.</li>
+          <li><b>Fond de plan DXF</b> en mètres : parcelle cotée, parcelles voisines numérotées, bâtiments avec hauteurs et volumes 3D, nord, échelle, cartouche.</li>
+          <li><b>Qualification</b> : rien, DP ou PC, architecte obligatoire ou non, délai d'instruction, articles du Code de l'urbanisme cités.</li>
+        </ul>
+      </div>
+      <figure style="margin:0"><img class="shot" src="img/plan-dxf.png" alt="Extrait de fond de plan DXF généré : parcelle en rouge cotée, parcelles voisines numérotées, bâtiments en bleu avec leur hauteur" width="645" height="624" loading="lazy"><figcaption class="small">Fond de plan généré automatiquement (centre de Mantes-la-Jolie), avant import dans Revit ou AutoCAD.</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Quatre agents IA spécialisés</h2>
+      <p class="lead">Ils travaillent dans Claude (Desktop ou Code), branchés sur le logiciel et sur Revit. Ils proposent, vous validez : aucun envoi ni modification de maquette sans votre accord.</p>
+      <div class="grid">
+        <div class="card"><h3>Analyste urbanisme</h3><p class="small">Lit le règlement de la zone, remplit le tableau des règles avec la page source, signale ce qui doit être vérifié.</p></div>
+        <div class="card"><h3>Modeleur Revit</h3><p class="small">Importe le fond de plan, lit la maquette (niveaux, phases, surfaces) et contrôle les feuilles DP / PCMI.</p></div>
+        <div class="card"><h3>Rédacteur</h3><p class="small">Notice descriptive, mémoire technique, réponse à une demande de pièces : à partir des données réelles, sans rien inventer.</p></div>
+        <div class="card"><h3>Contrôleur</h3><p class="small">Relit le dossier avant dépôt : surfaces cohérentes, pièces manquantes, cotes aux limites, mentions ABF.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Compatibilité</h2>
+      <table>
+        <tr><th>Logiciel</th><th>Ce qui marche</th><th>Condition</th></tr>
+        <tr><td>Revit 2027 (complet)</td><td>Import du fond de plan DXF, lecture et contrôle de la maquette par les agents</td><td>Serveur MCP Autodesk (préversion) installé ; Revit LT n'accepte pas les extensions</td></tr>
+        <tr><td>Revit 2023 à 2026, Revit LT</td><td>Import du fond de plan DXF</td><td>Aucune</td></tr>
+        <tr><td>AutoCAD / AutoCAD LT 2024+</td><td>Fond de plan DXF (Lambert 93 réel ou origine locale), commandes AP_SURF, AP_TOTAL, AP_RECUL, AP_CALQUES</td><td>Commandes AutoLISP : en cours de test</td></tr>
+        <tr><td>Allplan, ArchiCAD, BricsCAD</td><td>Fond de plan DXF</td><td>Aucune</td></tr>
+      </table>
+      <p class="small">Couverture : toute la France métropolitaine pour le cadastre et les communes dont le document d'urbanisme est publié sur le Géoportail de l'urbanisme. Les résultats sont une aide : seul le règlement officiel fait foi.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Programme pilote</h2>
+      <p class="lead">Le logiciel est en cours de test. Nous cherchons quelques entreprises pour l'utiliser sur de vrais dossiers et nous dire ce qui manque.</p>
+      <div class="grid">
+        <div class="card featured"><span class="tag">Ouvert</span><h3>Pilote</h3><div class="price">Gratuit <small>pendant le test</small></div><ul><li>Installation à distance</li><li>Toutes les fonctions et les 4 agents</li><li>Un échange de retour d'expérience par mois</li></ul></div>
+        <div class="card"><h3>Licence</h3><div class="price">Sur devis</div><ul><li>Selon le nombre de postes</li><li>Tarif fixé avant engagement, payé d'avance</li><li>Mises à jour comprises pendant la période payée</li></ul></div>
+        <div class="card"><h3>Sur mesure</h3><div class="price">Sur devis</div><ul><li>Gabarit Revit à votre charte</li><li>Familles et nomenclatures</li><li>Agents adaptés à vos process</li></ul></div>
+      </div>
+      <p class="small">Le logiciel utilise Claude (Anthropic) : un abonnement Claude est nécessaire pour les agents ; la partie analyse et DXF fonctionne sans.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>Rejoindre le pilote ou demander une démo</h2>
+      <p class="lead">Démonstration en visio de 30 minutes sur une de vos adresses.</p>
+      <!-- À BRANCHER : mettre l'URL du formulaire (Tally, Formspree…) dans data-endpoint. Vide = message de démonstration. -->
+      <form class="contact-form" data-endpoint="" data-sujet="Professionnel - logiciel" method="post">
+        <div><label for="entreprise">Entreprise</label><input id="entreprise" name="entreprise" required autocomplete="organization"></div>
+        <div><label for="nom">Nom</label><input id="nom" name="nom" required autocomplete="name"></div>
+        <div><label for="contact">E-mail professionnel ou téléphone</label><input id="contact" name="contact" required ></div>
+        <div><label for="logiciel">Logiciel principal</label><select id="logiciel" name="logiciel"><option>Revit</option><option>Revit LT</option><option>AutoCAD</option><option>AutoCAD LT</option><option>Allplan</option><option>ArchiCAD</option><option>Autre</option></select></div>
+        <div><label for="volume">Nombre de DP / PC par an (environ)</label><select id="volume" name="volume"><option>Moins de 10</option><option>10 à 50</option><option>50 à 200</option><option>Plus de 200</option></select></div>
+        <div><label for="besoin">Ce qui vous fait perdre le plus de temps aujourd'hui</label><textarea id="besoin" name="besoin" ></textarea></div>
+        <button class="btn" type="submit">Demander une démo</button>
+        <p class="form-msg" role="status"></p>
+        <p class="small">Vos informations servent uniquement à répondre à votre demande et ne sont jamais revendues. <a href="confidentialite.html">En savoir plus</a>.</p>
+      </form>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <p><b>Atelier Parcelle</b> · Dossiers d'urbanisme · Logiciel pour Revit et AutoCAD · Modélisation BIM · Yvelines (78)</p>
+    <!-- À COMPLÉTER avant la mise en ligne réelle : nom de l'entrepreneur, SIRET, adresse, assurance RC Pro, médiateur de la consommation. -->
+    <p class="small">Entrepreneur individuel · SIRET [à compléter] · TVA non applicable, art. 293 B du CGI</p>
+    <p class="small"><a href="particuliers.html">Particuliers</a> · <a href="professionnels.html">Professionnels</a> · <a href="sur-mesure.html">Sur mesure</a> · <a href="mentions-legales.html">Mentions légales</a> · <a href="confidentialite.html">Confidentialité</a> · <a href="cgv.html">CGV</a></p>
+  </div>
+</footer>
+<script src="formulaire.js"></script>
+</body>
+</html>

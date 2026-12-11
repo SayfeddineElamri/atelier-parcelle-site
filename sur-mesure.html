@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modélisation BIM sur mesure : Revit, Allplan, AutoCAD | Atelier Parcelle</title>
+<meta name="description" content="Modélisation BIM sur mesure par un ingénieur génie civil ESTP : maquettes Revit, Allplan, AutoCAD, existant à partir de plans, structure, familles paramétriques, gabarits, conversion DWG vers BIM.">
+<!-- VERSION DE DÉMONSTRATION : retirer la ligne robots ci-dessous et le bandeau .demo quand les mentions légales sont complètes. -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://www.atelier-parcelle.fr/sur-mesure.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Modélisation BIM sur mesure : Revit, Allplan, AutoCAD | Atelier Parcelle">
+<meta property="og:description" content="Modélisation BIM sur mesure par un ingénieur génie civil ESTP : maquettes Revit, Allplan, AutoCAD, existant à partir de plans, structure, familles paramétriques, gabarits, conversion DWG vers BIM.">
+<meta property="og:locale" content="fr_FR">
+</head>
+<body>
+<div class="demo">Version de démonstration : site en préparation, aucune commande n'est encore possible.</div>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html">Atelier <span>Parcelle</span></a>
+    <nav>
+      <a class="hide-sm" href="particuliers.html">Particuliers</a>
+      <a class="hide-sm" href="professionnels.html">Professionnels</a>
+      <a class="hide-sm" href="sur-mesure.html" aria-current="page">Sur mesure</a>
+      <a class="btn" href="sur-mesure.html#contact">Nous écrire</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="wrap hero">
+    <span class="kicker">Modélisation sur mesure</span>
+    <h1>Votre projet compliqué, modélisé proprement.</h1>
+    <p>Un ingénieur génie civil formé au BIM modélise vos projets dans le logiciel que vous utilisez, avec vos conventions, et vous livre des fichiers propres et exploitables.</p>
+    <div class="cta"><a class="btn" href="#contact">Décrire mon projet</a></div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <h2>Ce que nous modélisons</h2>
+      <div class="grid">
+        <div class="card"><h3>Existant à partir de plans</h3><p class="small">Plans papier, PDF ou DWG transformés en maquette Revit ou Allplan : murs, planchers, toitures, ouvertures, niveaux.</p></div>
+        <div class="card"><h3>Structure</h3><p class="small">Maquettes de gros œuvre : voiles, poteaux, poutres, dalles, fondations, avec la logique d'un ingénieur structure.</p></div>
+        <div class="card"><h3>Familles et objets</h3><p class="small">Familles Revit paramétriques, objets Allplan, blocs dynamiques AutoCAD, bibliothèques à votre charte.</p></div>
+        <div class="card"><h3>Gabarits et standards</h3><p class="small">Gabarits de projet, paramètres partagés, filtres, gabarits de vue, nomenclatures, mises en page.</p></div>
+        <div class="card"><h3>Conversion DWG → BIM</h3><p class="small">Reprise de plans 2D en maquette 3D cohérente, prête pour les métrés et les plans.</p></div>
+        <div class="card"><h3>Plans et métrés</h3><p class="small">Plans, coupes, façades, nomenclatures et quantités extraits de la maquette.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Logiciels</h2>
+      <table>
+        <tr><th>Logiciel</th><th>Formats livrés</th></tr>
+        <tr><td>Revit</td><td>RVT, RFA, IFC, DWG, PDF</td></tr>
+        <tr><td>Allplan</td><td>NDW / projet, IFC, DWG, PDF</td></tr>
+        <tr><td>AutoCAD</td><td>DWG, DXF, PDF</td></tr>
+        <tr><td>Autre (ArchiCAD, Tekla…)</td><td>IFC et formats natifs selon le projet : à voir ensemble</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Comment ça se passe</h2>
+      <div class="steps">
+        <div class="step"><h3>Vous envoyez les éléments</h3><p>Plans, photos, cahier des charges BIM, logiciel et version.</p></div>
+        <div class="step"><h3>Devis ferme</h3><p>Périmètre, niveau de détail, délai et prix fixés par écrit avant de commencer.</p></div>
+        <div class="step"><h3>Modélisation</h3><p>Point d'étape à mi-parcours avec une vue 3D et les premiers plans.</p></div>
+        <div class="step"><h3>Livraison</h3><p>Fichiers natifs + IFC, contrôle de cohérence, une série de corrections comprise.</p></div>
+      </div>
+      <p class="small">Pas de prestation d'architecte : nous ne signons pas de permis de construire soumis à architecte et nous ne faisons pas de calcul de structure réglementaire.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>Décrire mon projet</h2>
+      <p class="lead">Réponse sous 48 h avec des questions ou un devis.</p>
+      <!-- À BRANCHER : mettre l'URL du formulaire (Tally, Formspree…) dans data-endpoint. Vide = message de démonstration. -->
+      <form class="contact-form" data-endpoint="" data-sujet="Modélisation sur mesure" method="post">
+        <div><label for="nom">Nom et entreprise</label><input id="nom" name="nom" required autocomplete="name"></div>
+        <div><label for="contact">E-mail ou téléphone</label><input id="contact" name="contact" required ></div>
+        <div><label for="logiciel">Logiciel souhaité</label><select id="logiciel" name="logiciel"><option>Revit</option><option>Allplan</option><option>AutoCAD</option><option>Autre</option></select></div>
+        <div><label for="type">Type de mission</label><select id="type" name="type"><option>Existant à partir de plans</option><option>Structure</option><option>Familles / objets</option><option>Gabarit / standards</option><option>Conversion DWG vers BIM</option><option>Autre</option></select></div>
+        <div><label for="delai">Délai souhaité</label><input id="delai" name="delai" placeholder="Ex. : sous 3 semaines"></div>
+        <div><label for="details">Description du projet</label><textarea id="details" name="details" required placeholder="Surface, nombre de niveaux, documents disponibles, niveau de détail attendu"></textarea></div>
+        <button class="btn" type="submit">Envoyer</button>
+        <p class="form-msg" role="status"></p>
+        <p class="small">Vos informations servent uniquement à répondre à votre demande et ne sont jamais revendues. <a href="confidentialite.html">En savoir plus</a>.</p>
+      </form>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <p><b>Atelier Parcelle</b> · Dossiers d'urbanisme · Logiciel pour Revit et AutoCAD · Modélisation BIM · Yvelines (78)</p>
+    <!-- À COMPLÉTER avant la mise en ligne réelle : nom de l'entrepreneur, SIRET, adresse, assurance RC Pro, médiateur de la consommation. -->
+    <p class="small">Entrepreneur individuel · SIRET [à compléter] · TVA non applicable, art. 293 B du CGI</p>
+    <p class="small"><a href="particuliers.html">Particuliers</a> · <a href="professionnels.html">Professionnels</a> · <a href="sur-mesure.html">Sur mesure</a> · <a href="mentions-legales.html">Mentions légales</a> · <a href="confidentialite.html">Confidentialité</a> · <a href="cgv.html">CGV</a></p>
+  </div>
+</footer>
+<script src="formulaire.js"></script>
+</body>
+</html>
